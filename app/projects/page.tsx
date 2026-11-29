@@ -5,8 +5,8 @@ import PageHeader from "@/components/PageHeader";
 // - `image`: put the photo in /public and set e.g. "/project-1.jpg" 
 const projects = [
   {
-    title: "Project name",
-    desc: "",
+    title: "Pathari Sanischare Solar Project PV",
+    desc: "10MWAC with Battery Energy Storage System (50 MWh) Project",
     image: "",
   },
 ];
